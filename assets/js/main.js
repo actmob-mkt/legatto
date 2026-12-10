@@ -8,7 +8,7 @@
   var PAGES = {
     'Main.dc.html': 'index.html', 'Produtos.dc.html': 'produtos.html', 'Produto.dc.html': 'produto.html', 'ProdutoVariacao.dc.html': 'produto-chuveiro.html', 'ProdutoDucha.dc.html': 'produto-ducha.html', 'ProdutoPendente.dc.html': 'produto-pendente.html',
     'QuemSomos.dc.html': 'quem-somos.html', 'Cases.dc.html': 'cases.html', 'Blog.dc.html': 'blog.html',
-    'BlogPost.dc.html': 'blog-artigo.html', 'Contato.dc.html': 'contato.html',
+    'BlogPost.dc.html': 'blog-artigo.html', 'Contato.dc.html': 'contato.html', 'LojaCenter.dc.html': 'loja-center.html', 'LojaConceito.dc.html': 'loja-conceito.html', 'LojaOutlet.dc.html': 'loja-outlet.html', 'TrabalheConosco.dc.html': 'trabalhe-conosco.html',
     'VendaEmpresas.dc.html': 'venda-para-empresas.html', 'GrupoVip.dc.html': 'grupo-vip.html',
     'GrupoVipObrigado.dc.html': 'grupo-vip-obrigado.html', 'Carrinho.dc.html': 'carrinho.html',
     'Login.dc.html': 'login.html', 'Cadastro.dc.html': 'criar-conta.html', 'RecuperarSenha.dc.html': 'recuperar-senha.html',
